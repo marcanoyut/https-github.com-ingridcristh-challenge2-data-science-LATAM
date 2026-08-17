@@ -1,16 +1,16 @@
-🧠 Objetivos del Desafío
-Preparar los datos para el modelado (tratamiento, codificación, normalización).
-Realizar análisis de correlación y selección de variables.
-Entrenar dos o más modelos de clasificación.
-Evaluar el rendimiento de los modelos con métricas.
-Interpretar los resultados, incluyendo la importancia de las variables.
-Crear una conclusión estratégica señalando los principales factores que influyen en la cancelación.
+# 📡 TelecomX: Desafío de Retención de Clientes & Machine Learning
 
-🧰 Lo que vas a practicar
-✅ Preprocesamiento de datos para Machine Learning
-✅ Construcción y evaluación de modelos predictivos
-✅ Interpretación de resultados y entrega de insights
-✅ Comunicación técnica con enfoque estratégico
+## 🎯 Objetivos del Desafío
+* **Preparación de Datos:** Tratamiento, codificación y normalización de variables.
+* **Análisis Exploratorio:** Análisis de correlación y selección de variables críticas.
+* **Modelado Predictivo:** Entrenamiento y evaluación de múltiples modelos de clasificación.
+* **Interpretación de Métricas:** Evaluación del rendimiento e identificación de la importancia de variables.
+* **Conclusión Estratégica:** Diagnóstico comercial señalando los factores clave que influyen en la cancelación del servicio (*Churn*).
 
-🚀 Ahora eres: Analista Junior de Machine Learning
-Telecom X confía en tu entrega para dar los próximos pasos hacia una solución de inteligencia predictiva eficaz.
+---
+
+## 🛠️ Habilidades & Practica Aplicada
+* **Preprocesamiento de Datos:** Limpieza y transformación para Machine Learning.
+* **Modelos Predictivos:** Construcción y validación de algoritmos de clasificación.
+* **Insights de Negocio:** Interpretación de resultados para decisiones comerciales.
+* **Comunicación Técnica:** Documentación clara orientada a stakeholders.
