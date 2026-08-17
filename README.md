@@ -1,6 +1,6 @@
-# 📡 TelecomX: Desafío de Retención de Clientes & Machine Learning
+# TelecomX: Desafío de Retención de Clientes & Machine Learning
 
-## 🎯 Objetivos del Desafío
+##  Objetivos del Desafío
 * **Preparación de Datos:** Tratamiento, codificación y normalización de variables.
 * **Análisis Exploratorio:** Análisis de correlación y selección de variables críticas.
 * **Modelado Predictivo:** Entrenamiento y evaluación de múltiples modelos de clasificación.
@@ -9,7 +9,7 @@
 
 ---
 
-## 🛠️ Habilidades & Practica Aplicada
+## Habilidades & Practica Aplicada
 * **Preprocesamiento de Datos:** Limpieza y transformación para Machine Learning.
 * **Modelos Predictivos:** Construcción y validación de algoritmos de clasificación.
 * **Insights de Negocio:** Interpretación de resultados para decisiones comerciales.
